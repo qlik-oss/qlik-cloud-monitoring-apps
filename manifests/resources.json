@@ -148,8 +148,8 @@
     {
         "id": 50,
         "name": "Access Evaluator",
-        "version": "v2.1.2",
-        "source": "https://github.com/qlik-oss/qlik-cloud-access-evaluator/releases/download/v2.1.2/Access-Evaluator.qvf",
+        "version": "v2.2.0",
+        "source": "https://github.com/qlik-oss/qlik-cloud-access-evaluator/releases/download/v2.2.0/Access-Evaluator.qvf",
         "qcmaInstaller": true,
         "subscriptionTypes": ["user","capacity"],
         "requiredRoles": ["TenantAdmin"]
@@ -157,8 +157,8 @@
     {
         "id": 60,
         "name": "Automation Analyzer",
-        "version": "v1.2.5",
-        "source": "https://github.com/qlik-oss/qlik-cloud-automation-analyzer/releases/download/v1.2.5/Automation-Analyzer.qvf",
+        "version": "v1.3.0",
+        "source": "https://github.com/qlik-oss/qlik-cloud-automation-analyzer/releases/download/v1.3.0/Automation-Analyzer.qvf",
         "qcmaInstaller": true,
         "subscriptionTypes": ["user","capacity"],
         "requiredRoles": ["TenantAdmin"]
@@ -166,11 +166,13 @@
     {
         "id": 70,
         "name": "Answers Analyzer",
-        "version": "v1.1.0",
-        "source": "https://github.com/qlik-oss/qlik-cloud-answers-analyzer/releases/download/v1.1.0/Answers-Analyzer.qvf",
+        "version": "v1.2.0",
+        "source": "https://github.com/qlik-oss/qlik-cloud-answers-analyzer/releases/download/v1.2.0/Answers-Analyzer.qvf",
         "qcmaInstaller": true,
         "subscriptionTypes": ["user","capacity"],
-        "requiredRoles": ["TenantAdmin","AuditAdmin"]
+        "requiredRoles": ["TenantAdmin","AuditAdmin"],
+        "deprecated": true,
+        "deprecationMessage": "Answers Analyzer is deprecated and replaced by AI Analyzer. Existing installations will continue to be updated, but it will not be installed on tenants where it is not already present. Install it manually if required."
     },
     {
         "id": 80,
@@ -202,5 +204,14 @@
                 "value": "SET vConsoleSettingsCollector = 1; // comment out rest of this line"
             }
         ]
+    },
+    {
+        "id": 100,
+        "name": "AI Analyzer",
+        "version": "v1.0.1",
+        "source": "https://github.com/qlik-oss/qlik-cloud-ai-analyzer/releases/download/v1.0.1/AI-Analyzer.qvf",
+        "qcmaInstaller": true,
+        "subscriptionTypes": ["user","capacity"],
+        "requiredRoles": ["TenantAdmin"]
     }
 ]
