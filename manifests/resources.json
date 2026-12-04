@@ -166,11 +166,13 @@
     {
         "id": 70,
         "name": "Answers Analyzer",
-        "version": "v1.1.0",
-        "source": "https://github.com/qlik-oss/qlik-cloud-answers-analyzer/releases/download/v1.1.0/Answers-Analyzer.qvf",
+        "version": "v1.2.0",
+        "source": "https://github.com/qlik-oss/qlik-cloud-answers-analyzer/releases/download/v1.2.0/Answers-Analyzer.qvf",
         "qcmaInstaller": true,
         "subscriptionTypes": ["user","capacity"],
-        "requiredRoles": ["TenantAdmin","AuditAdmin"]
+        "requiredRoles": ["TenantAdmin","AuditAdmin"],
+        "deprecated": true,
+        "deprecationMessage": "Answers Analyzer is deprecated and replaced by AI Analyzer. Existing installations will continue to be updated, but it will not be installed on tenants where it is not already present. Install it manually if required."
     },
     {
         "id": 80,
