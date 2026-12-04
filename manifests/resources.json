@@ -148,8 +148,8 @@
     {
         "id": 50,
         "name": "Access Evaluator",
-        "version": "v2.1.2",
-        "source": "https://github.com/qlik-oss/qlik-cloud-access-evaluator/releases/download/v2.1.2/Access-Evaluator.qvf",
+        "version": "v2.2.0",
+        "source": "https://github.com/qlik-oss/qlik-cloud-access-evaluator/releases/download/v2.2.0/Access-Evaluator.qvf",
         "qcmaInstaller": true,
         "subscriptionTypes": ["user","capacity"],
         "requiredRoles": ["TenantAdmin"]
