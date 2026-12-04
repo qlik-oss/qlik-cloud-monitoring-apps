@@ -18,13 +18,16 @@ Monitoring apps may be designed for single or multiple tenant deployments, and a
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|-------------------------------|
 | [Access Evaluator](https://github.com/qlik-oss/qlik-cloud-access-evaluator)                                                                                                     | Single tenant                  | User, Capacity                |
 | [AI Analyzer](https://github.com/qlik-oss/qlik-cloud-ai-analyzer)                                                                                                               | Single tenant, Multiple tenant | User, Capacity                |
-| [Answers Analyzer](https://github.com/qlik-oss/qlik-cloud-answers-analyzer)                                                                                                     | Single tenant                  | User, Capacity                |
+| [Answers Analyzer](https://github.com/qlik-oss/qlik-cloud-answers-analyzer) (deprecated, see note below)                                                                        | Single tenant                  | User, Capacity                |
 | [App Analyzer](https://github.com/qlik-oss/qlik-cloud-app-analyzer)                                                                                                             | Single tenant, Multiple tenant | User, Capacity                |
 | [Automation Analyzer](https://github.com/qlik-oss/qlik-cloud-automation-analyzer)                                                                                               | Single tenant                  | User, Capacity                |
 | [Entitlement Analyzer](https://github.com/qlik-oss/qlik-cloud-entitlement-analyzer)                                                                                             | Single tenant, Multiple tenant | User                          |
 | [Reload Analyzer](https://github.com/qlik-oss/qlik-cloud-reload-analyzer)                                                                                                       | Single tenant, Multiple tenant | User, Capacity                |
 | [Report Analyzer](https://github.com/qlik-oss/qlik-cloud-report-analyzer)                                                                                                       | Single tenant                  | User, Capacity                |
 | [OEM Dashboard](https://github.com/qlik-oss/qlik-cloud-oem-dashboard)                                                                                                           | Multiple tenant                | User                          |
+
+> [!NOTE]
+> **Answers Analyzer is deprecated.** It covers the legacy Knowledge Base Assistants on unstructured data, and is replaced by the [AI Analyzer](https://github.com/qlik-oss/qlik-cloud-ai-analyzer). Use the AI Analyzer for new deployments. Existing Answers Analyzer installations can continue to be updated, and if you still need it on a new tenant, install it manually from its repository.
 
 If you are looking for more information on Qlik monitoring apps, including Client-Managed monitoring apps,
 please review [this community article](https://community.qlik.com/t5/Official-Support-Articles/The-Qlik-Sense-Monitoring-Applications-for-Cloud-and-On-Premise/ta-p/1822454).
