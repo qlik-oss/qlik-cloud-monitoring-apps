@@ -20,14 +20,10 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Install dependencies
-        run: npm install axios
-
       - name: Verify attributes & file paths
         run: |
           node -e "
           const fs = require('fs');
-          const axios = require('axios');
           const resources = JSON.parse(fs.readFileSync('manifests/resources.json', 'utf8'));
           const requiredFields = ['id', 'name', 'version', 'source', 'qcmaInstaller', 'subscriptionTypes', 'requiredRoles'];
           let allValid = true;
@@ -47,7 +43,8 @@ jobs:
 
           const checkSource = async (url) => {
               try {
-              await axios.head(url);
+              const res = await fetch(url, { method: 'HEAD', redirect: 'follow' });
+              if (!res.ok) throw new Error(res.status);
               console.log(\`Verified path: \${url}\`);
             } catch (error) {
               console.error(\`Source URL not found: \${url}\`);
