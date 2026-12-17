@@ -2543,7 +2543,7 @@
           "id": "set_value",
           "key": "F54109D0-B3B3-4AB8-AB22-1E1379CCFA98",
           "name": "Set value of { variable }",
-          "value": "4"
+          "value": "5"
         }
       ]
     },
@@ -3558,6 +3558,12 @@
         },
         {
           "id": "add_item",
+          "key": "4E33BDDE-8F27-466A-9654-FF4E22B60A70",
+          "name": "Add item to { variable }",
+          "value": "AI Analyzer"
+        },
+        {
+          "id": "add_item",
           "key": "6716C27F-4A80-44FE-8CEC-DF73FD5FF17A",
           "name": "Add item to { variable }",
           "value": "Answers Analyzer"
@@ -4217,7 +4223,7 @@
       ],
       "x": -2802,
       "y": 16814,
-      "childTrueId": "40EC15FE-C25F-442B-8CD9-5C87150436B3",
+      "childTrueId": "FBE2AD36-15AD-482B-8835-2D55E04709FB",
       "childFalseId": null
     },
     {
@@ -4967,6 +4973,80 @@
       "y": 16894,
       "childTrueId": "BC596D9A-38F8-4F9A-8DC9-1D0DC81A57C4",
       "childFalseId": null
+    },
+    {
+      "id": "FBE2AD36-15AD-482B-8835-2D55E04709FB",
+      "type": "IfElseBlock",
+      "disabled": false,
+      "name": "condition36",
+      "displayName": "Condition 36",
+      "comment": "If the app is deprecated and no copy exists in the managed space (neither up to date nor needing an update), skip it. Deprecated apps are only updated where they already exist.",
+      "childId": null,
+      "inputs": [
+        {
+          "id": "conditions",
+          "value": {
+            "mode": "all",
+            "conditions": [
+              {
+                "input1": "{ $.loop2.item.deprecated }",
+                "input2": null,
+                "operator": "isTrue"
+              },
+              {
+                "input1": "{ $.workingAppExists }",
+                "input2": "0",
+                "operator": "="
+              },
+              {
+                "input1": "{ count: { $.workingAppList } }",
+                "input2": "0",
+                "operator": "="
+              }
+            ]
+          },
+          "type": "custom",
+          "structure": []
+        }
+      ],
+      "settings": [],
+      "collapsed": [
+        { "name": "both", "isCollapsed": false },
+        { "name": "yes", "isCollapsed": false },
+        { "name": "no", "isCollapsed": false }
+      ],
+      "x": -2802,
+      "y": 16894,
+      "childTrueId": "29DC90F2-D204-4FB0-A068-A9C6E08C28C5",
+      "childFalseId": "40EC15FE-C25F-442B-8CD9-5C87150436B3"
+    },
+    {
+      "id": "29DC90F2-D204-4FB0-A068-A9C6E08C28C5",
+      "type": "ShowBlock",
+      "disabled": false,
+      "name": "output55",
+      "displayName": "Output 55",
+      "comment": "Status output.",
+      "childId": null,
+      "inputs": [
+        {
+          "id": "input",
+          "value": "| {$.loop2.item.name} - Verify | Skipping deprecated app {$.loop2.item.name} as it is not already in [{$.managedSpaceName}]({$.tenantHostname}analytics/catalog?space_filter={$.managedSpaceId}). **Deprecated apps are only updated where they already exist, so it will not be installed.** {$.loop2.item.deprecationMessage} |",
+          "type": "string",
+          "structure": []
+        }
+      ],
+      "settings": [
+        {
+          "id": "display_mode",
+          "value": "add",
+          "type": "select",
+          "structure": []
+        }
+      ],
+      "collapsed": [{ "name": "loop", "isCollapsed": true }],
+      "x": -2922,
+      "y": 16974
     },
     {
       "id": "BC596D9A-38F8-4F9A-8DC9-1D0DC81A57C4",
